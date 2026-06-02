@@ -3,7 +3,7 @@
 var KEY_DISPLAY_TEXT = 0;
 var STORAGE_KEY = 'display_text';
 
-var CONFIG_BASE_URL = 'https://takeakitotoda.github.io/pebble-font-check/config.html';
+var CONFIG_BASE_URL = 'https://toyontaker.github.io/pebble-font-check/config.html';
 
 function buildConfigUrl(currentText) {
   return CONFIG_BASE_URL + '?text=' + encodeURIComponent(currentText || '');

@@ -1,0 +1,23 @@
+{
+  "name": "pebble-font-check",
+  "author": "takeakitotoda",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "pebble": {
+    "displayName": "Font Check",
+    "uuid": "9ad343b2-bf75-49e0-b7d7-a0ffedd01f80",
+    "sdkVersion": "3",
+    "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "emery"],
+    "watchapp": {
+      "watchface": false
+    },
+    "capabilities": ["configurable"],
+    "messageKeys": {
+      "KEY_DISPLAY_TEXT": 0
+    },
+    "resources": {
+      "media": []
+    }
+  }
+}
